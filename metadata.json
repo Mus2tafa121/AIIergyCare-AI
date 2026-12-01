@@ -1,0 +1,6 @@
+{
+  "name": "AllergyCare AI",
+  "description": "An intelligent bilingual medical educational chatbot providing clear, reliable food allergy guidance referenced from WHO, FDA, and FARE.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
